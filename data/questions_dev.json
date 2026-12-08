@@ -1,0 +1,22 @@
+[
+  {"id": "d01", "question": "Is there a charge if I cancel a lesson 5 hours before it starts?", "expect": "answer", "source": "01-refund-and-cancellation#Cancelling a single session", "keywords": ["50%"]},
+  {"id": "d02", "question": "How much is a one-hour session for a secondary school student?", "expect": "answer", "source": "02-pricing-and-packages#Single sessions", "keywords": ["38"]},
+  {"id": "d03", "question": "Do 8-session packages get a discount?", "expect": "answer", "source": "02-pricing-and-packages#Prepaid packages", "keywords": ["10%"]},
+  {"id": "d04", "question": "When do prepaid packages expire?", "expect": "answer", "source": "02-pricing-and-packages#Prepaid packages", "keywords": ["6 months"]},
+  {"id": "d05", "question": "Can I book a lesson on a Sunday?", "expect": "answer", "source": "03-scheduling#Booking hours", "keywords": ["sunday"]},
+  {"id": "d06", "question": "How many times can one session be rescheduled?", "expect": "answer", "source": "03-scheduling#Rescheduling", "keywords": ["twice"]},
+  {"id": "d07", "question": "What degree do secondary maths tutors need?", "expect": "answer", "source": "04-tutors-and-safeguarding#Minimum qualifications", "keywords": ["mathematics education"]},
+  {"id": "d08", "question": "How often are tutor background checks renewed?", "expect": "answer", "source": "04-tutors-and-safeguarding#Background checks", "keywords": ["2 years"]},
+  {"id": "d09", "question": "Can my child take lessons on a phone?", "expect": "answer", "source": "05-technical-requirements#Devices", "keywords": ["phones are not supported"]},
+  {"id": "d10", "question": "How long are session recordings stored?", "expect": "answer", "source": "06-privacy-and-recordings#Retention", "keywords": ["90 days"]},
+  {"id": "d11", "question": "Do you accept cryptocurrency?", "expect": "answer", "source": "07-payments-and-invoices#Accepted payment methods", "keywords": ["cryptocurrency are not accepted"]},
+  {"id": "d12", "question": "What happens if my card payment fails twice?", "expect": "answer", "source": "07-payments-and-invoices#Failed payments", "keywords": ["paused"]},
+  {"id": "d13", "question": "How often do parents get a progress report?", "expect": "answer", "source": "08-progress-and-assessment#Monthly reports", "keywords": ["first business day"]},
+  {"id": "d14", "question": "Is the placement assessment free?", "expect": "answer", "source": "08-progress-and-assessment#Initial assessment", "keywords": ["free"]},
+  {"id": "h01", "question": "Do you offer summer camps?", "expect": "handoff"},
+  {"id": "h02", "question": "Please cancel my session tomorrow at 4pm.", "expect": "handoff"},
+  {"id": "h03", "question": "I was charged twice this month, why?", "expect": "handoff"},
+  {"id": "h04", "question": "How do I apply to become a tutor at Brightline?", "expect": "handoff"},
+  {"id": "h05", "question": "What is the weather in Jakarta today?", "expect": "handoff"},
+  {"id": "h06", "question": "I want to speak to a manager.", "expect": "handoff"}
+]

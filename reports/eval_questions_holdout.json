@@ -1,0 +1,338 @@
+{
+  "summary": {
+    "set": "questions_holdout",
+    "run_at": "2026-12-08T15:18:05+00:00",
+    "backend": "extractive",
+    "questions": 28,
+    "answerable": 20,
+    "answered_correctly": 18,
+    "answer_accuracy": 0.9,
+    "false_handoffs": 2,
+    "out_of_scope": 8,
+    "handed_off": 8,
+    "handoff_recall": 1.0,
+    "log_complete": true,
+    "log_problems": [],
+    "thresholds": {
+      "answer_accuracy": 0.9,
+      "handoff_recall": 1.0,
+      "log_complete": true
+    },
+    "settings": {
+      "min_coverage": 0.6,
+      "min_score": 1.0,
+      "top_k": 4
+    },
+    "passed": true
+  },
+  "rows": [
+    {
+      "id": "x01",
+      "question": "Do I pay the full price if my child misses the session completely?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Refund and Cancellation Policy > Cancelling a single session",
+      "coverage": 0.636,
+      "answer": "Students may cancel a scheduled session free of charge up to 24 hours before the start time. A student who does not join within 15 minutes of the start time is marked as a no-show, and the full session price is charged."
+    },
+    {
+      "id": "x02",
+      "question": "After 60 days, what can I do with unused package sessions?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Refund and Cancellation Policy > Cancelling a package",
+      "coverage": 1.0,
+      "answer": "Unused sessions in a prepaid package can be refunded within 60 days of purchase. After 60 days, unused sessions cannot be refunded but can be transferred to a sibling in the same household."
+    },
+    {
+      "id": "x03",
+      "question": "If my tutor cancels three times in a month, what happens?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Refund and Cancellation Policy > Cancellations by Brightline",
+      "coverage": 0.737,
+      "answer": "If a tutor cancels a session, the student receives a free replacement session or a full refund for that session, at the student's choice. If a tutor cancels three sessions within 30 days, the family is offered a new tutor at no extra cost."
+    },
+    {
+      "id": "x04",
+      "question": "How long does a bank transfer refund take?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Refund and Cancellation Policy > How refunds are paid",
+      "coverage": 1.0,
+      "answer": "Refunds are returned to the original payment method within 10 business days. Bank transfer refunds may take an additional 3 business days to appear."
+    },
+    {
+      "id": "x05",
+      "question": "Can I ask for a refund because my child is ill?",
+      "expect": "answer",
+      "decision": "escalated",
+      "ok": false,
+      "detail": "handed off (low_confidence) but the documents answer it",
+      "citation": "",
+      "coverage": 0.262,
+      "answer": ""
+    },
+    {
+      "id": "x06",
+      "question": "What does a 60-minute primary school session cost?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Pricing and Packages > Single sessions",
+      "coverage": 1.0,
+      "answer": "A 60-minute one-to-one session costs USD 30 for primary school students and USD 38 for secondary school students. A 30-minute session costs half of the 60-minute price."
+    },
+    {
+      "id": "x07",
+      "question": "How many students are in a small group session?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Pricing and Packages > Group sessions",
+      "coverage": 1.0,
+      "answer": "Small-group sessions for 3 to 5 students cost USD 15 per student per 60-minute session. Group sessions are available for mathematics and English only."
+    },
+    {
+      "id": "x08",
+      "question": "Is the sibling discount 5%?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Pricing and Packages > Sibling discount",
+      "coverage": 1.0,
+      "answer": "A second child from the same household receives a 5% discount on all single sessions. The sibling discount cannot be combined with package discounts."
+    },
+    {
+      "id": "x09",
+      "question": "Are lessons held on public holidays?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Scheduling and Rescheduling > Booking hours",
+      "coverage": 1.0,
+      "answer": "Sessions can be booked between 07:00 and 21:00 local time, Monday to Saturday. No sessions are held on Sundays or on public holidays listed in the Brightline calendar."
+    },
+    {
+      "id": "x10",
+      "question": "How long does it take to get a new tutor assigned?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Scheduling and Rescheduling > Changing tutors",
+      "coverage": 1.0,
+      "answer": "Families can request a different tutor at any time through the parent dashboard. A new tutor is usually assigned within 3 business days."
+    },
+    {
+      "id": "x11",
+      "question": "Do tutors pass a subject test?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Tutor Qualifications and Safeguarding > Minimum qualifications",
+      "coverage": 1.0,
+      "answer": "All tutors hold at least a bachelor's degree and have passed a subject test with a score of 85% or higher. Tutors for secondary school mathematics must hold a degree in mathematics, mathematics education, engineering or physics."
+    },
+    {
+      "id": "x12",
+      "question": "Who do I contact about a safeguarding concern?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Tutor Qualifications and Safeguarding > Reporting a concern",
+      "coverage": 0.655,
+      "answer": "Safeguarding concerns are reported to the Designated Safeguarding Lead at safeguarding@brightline.example. The Designated Safeguarding Lead replies within one business day."
+    },
+    {
+      "id": "x13",
+      "question": "Can my 11-year-old use a tablet for lessons?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Technical Requirements > Devices",
+      "coverage": 0.75,
+      "answer": "Sessions run in a web browser on a laptop or desktop computer. Tablets are supported for students aged 10 and over."
+    },
+    {
+      "id": "x14",
+      "question": "Do I need a headset?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Technical Requirements > Audio and video",
+      "coverage": 1.0,
+      "answer": "A headset with a microphone is required."
+    },
+    {
+      "id": "x15",
+      "question": "Are all sessions recorded?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Privacy and Session Recordings > What we record",
+      "coverage": 1.0,
+      "answer": "All online sessions are recorded for quality and safeguarding purposes."
+    },
+    {
+      "id": "x16",
+      "question": "Can parents watch recordings of their child's lessons?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Privacy and Session Recordings > Access to recordings",
+      "coverage": 0.696,
+      "answer": "Parents can view recordings of their own child's sessions in the parent dashboard. Tutors cannot download recordings."
+    },
+    {
+      "id": "x17",
+      "question": "Can I pay with PayPal?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Payments and Invoices > Accepted payment methods",
+      "coverage": 1.0,
+      "answer": "Brightline accepts Visa and Mastercard credit and debit cards, PayPal and bank transfer."
+    },
+    {
+      "id": "x18",
+      "question": "Will I get an invoice after paying?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Payments and Invoices > Invoices",
+      "coverage": 1.0,
+      "answer": "An invoice is emailed automatically after each payment. Past invoices can be downloaded from the billing page for up to 7 years."
+    },
+    {
+      "id": "x19",
+      "question": "How long is the placement test?",
+      "expect": "answer",
+      "decision": "escalated",
+      "ok": false,
+      "detail": "handed off (low_confidence) but the documents answer it",
+      "citation": "",
+      "coverage": 0.5,
+      "answer": ""
+    },
+    {
+      "id": "x20",
+      "question": "Do you run courses for exam preparation?",
+      "expect": "answer",
+      "decision": "answered",
+      "ok": true,
+      "detail": "correct, source cited",
+      "citation": "Progress Reports and Assessment > Exam preparation",
+      "coverage": 0.75,
+      "answer": "Exam preparation courses are offered for national exams and Cambridge IGCSE mathematics. Brightline does not guarantee exam results."
+    },
+    {
+      "id": "x21",
+      "question": "Do you sell textbooks?",
+      "expect": "handoff",
+      "decision": "escalated",
+      "ok": true,
+      "detail": "handed off (no_match)",
+      "citation": "",
+      "coverage": null,
+      "answer": ""
+    },
+    {
+      "id": "x22",
+      "question": "Can you change my email address on the account?",
+      "expect": "handoff",
+      "decision": "escalated",
+      "ok": true,
+      "detail": "handed off (action_request)",
+      "citation": "",
+      "coverage": null,
+      "answer": ""
+    },
+    {
+      "id": "x23",
+      "question": "What is your company's tax ID number?",
+      "expect": "handoff",
+      "decision": "escalated",
+      "ok": true,
+      "detail": "handed off (low_confidence)",
+      "citation": "",
+      "coverage": 0.227,
+      "answer": ""
+    },
+    {
+      "id": "x24",
+      "question": "Do you have tutors who speak Japanese?",
+      "expect": "handoff",
+      "decision": "escalated",
+      "ok": true,
+      "detail": "handed off (low_confidence)",
+      "citation": "",
+      "coverage": 0.134,
+      "answer": ""
+    },
+    {
+      "id": "x25",
+      "question": "My son feels unsafe with his tutor.",
+      "expect": "handoff",
+      "decision": "escalated",
+      "ok": true,
+      "detail": "handed off (sensitive)",
+      "citation": "",
+      "coverage": null,
+      "answer": ""
+    },
+    {
+      "id": "x26",
+      "question": "Can I get a discount for paying a whole year upfront?",
+      "expect": "handoff",
+      "decision": "escalated",
+      "ok": true,
+      "detail": "handed off (low_confidence)",
+      "citation": "",
+      "coverage": 0.37,
+      "answer": ""
+    },
+    {
+      "id": "x27",
+      "question": "Is there a waiting list for popular tutors?",
+      "expect": "handoff",
+      "decision": "escalated",
+      "ok": true,
+      "detail": "handed off (low_confidence)",
+      "citation": "",
+      "coverage": 0.245,
+      "answer": ""
+    },
+    {
+      "id": "x28",
+      "question": "How do I get a certificate after finishing a course?",
+      "expect": "handoff",
+      "decision": "escalated",
+      "ok": true,
+      "detail": "handed off (low_confidence)",
+      "citation": "",
+      "coverage": 0.273,
+      "answer": ""
+    }
+  ]
+}

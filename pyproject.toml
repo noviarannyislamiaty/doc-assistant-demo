@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-assistant-demo"
+version = "0.1.0"
+description = "Answers questions from documents with cited sources, hands uncertain questions to a person by email, and logs everything."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdf>=4"]
+dev = ["pytest>=8", "pypdf>=4", "reportlab>=4"]
+
+[project.scripts]
+doc-assistant = "assistant.cli:main"
+
+[tool.setuptools]
+packages = ["assistant"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
